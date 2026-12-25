@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+lightgbm==4.7.0
+catboost==1.2.10
