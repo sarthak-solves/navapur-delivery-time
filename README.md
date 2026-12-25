@@ -8,7 +8,7 @@ AI Confluence 2026 Hackathon, IIT Guwahati. The task is to predict how many minu
 | Physical model only | 5.02 |
 | **Final blend** | **4.90** |
 
-These scores come from 20% of the training orders that were hidden from every step that learns from delivery times inside the notebook. The river line is the exception: it was fitted earlier on all training orders.
+These scores come from 20% of the training orders that were hidden from every step that learns from delivery times inside the notebook. There are three exceptions: the river line, the evening traffic areas and the model settings were chosen earlier using all training orders, so the score may be slightly optimistic.
 
 ## Idea
 
