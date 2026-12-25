@@ -19,7 +19,7 @@ Before modelling, we clean three partner formats, recover restaurants and buildi
 
 ## Validation
 
-We hid 20% of the training orders and predicted them the same way as the test file. RMSE was 4.90 minutes, against 18.43 for always guessing the average. The river line was fitted earlier on all training orders.
+We hid 20% of the training orders and predicted them the same way as the test file. RMSE was 4.90 minutes, against 18.43 for always guessing the average. The river line, the evening traffic areas and the model settings were chosen earlier using all training orders, so this score may be slightly optimistic.
 
 ## Reproduction
 
